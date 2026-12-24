@@ -7,16 +7,15 @@ ng () {
         res=1
 }
 
-res=0
-
-out=$(./dice)
+res=
+out=$(./dice <<< "")
 num=$(echo "$out" | sed -n '1p')
 sum=$(echo "$out" | sed -n '2p')
 
 echo "$num" | grep -Eq '^[1-6]$' || ng "$LINENO"
 [ "$num" = "$sum" ] || ng "$LINENO"
 
-out=$(./dice 3)
+out=$(./dice <<< "3")
 num=$(echo "$out" | sed -n '1p')
 sum=$(echo "$out" | sed -n '2p')
 
