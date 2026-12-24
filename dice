@@ -6,7 +6,17 @@ import random
 import sys
 
 line = sys.stdin.readline().strip()
-digits = int(line) if line else 1
+
+if not line:
+    digits = 1
+else:
+    try:
+        digits = int(line)
+        if digits < 1:
+            raise ValueError
+    except ValueError:
+        print("エラー: 1以上の整数を入力してください", file=sys.stderr)
+        sys.exit(1)
 
 rolls = [random.randint(1, 6) for _ in range(digits)]
 
