@@ -5,10 +5,8 @@
 import random
 import sys
 
-if len(sys.argv) > 1:
-    digits = int(sys.argv[1])
-else:
-    digits = 1
+line = sys.stdin.readline().strip()
+digits = int(line) if line else 1
 
 rolls = [random.randint(1, 6) for _ in range(digits)]
 
