@@ -12,7 +12,7 @@ chmod +x dice
 
 ## 使用例
 ```bash
-\$ ./dice <<< 2
+$ ./dice <<< 2
 12
 3
 ```
