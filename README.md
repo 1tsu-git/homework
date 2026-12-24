@@ -8,6 +8,7 @@
 git clone [https://github.com/1tsu-git/homework.git](https://github.com/1tsu-git/homework.git)
 cd homework
 chmod +x dice
+```
 
 ## 使用例
 $ ./dice <<< 2
