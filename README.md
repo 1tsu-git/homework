@@ -11,9 +11,11 @@ chmod +x dice
 ```
 
 ## 使用例
-$ ./dice <<< 2
+```bash
+\$ ./dice <<< 2
 12
 3
+```
 
 ## 必要なソフトウェア
 - Python
