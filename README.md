@@ -3,7 +3,16 @@
 
 ６面ダイスを振るコマンドです。合計値を足すことができます。
 
-例　$dice 2　12　3
+## インストール方法
+```bash
+git clone [https://github.com/1tsu-git/homework.git](https://github.com/1tsu-git/homework.git)
+cd homework
+chmod +x dice
+
+## 使用例
+$ ./dice <<< 2
+12
+3
 
 ## 必要なソフトウェア
 - Python
